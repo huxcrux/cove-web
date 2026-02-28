@@ -1,4 +1,4 @@
-# Cove
+# Crampr
 
 A chill, unified todo app that pulls your tasks and events into one place.
 
